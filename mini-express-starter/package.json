@@ -1,0 +1,10 @@
+{
+  "name": "mini-express",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "example": "node --watch example.js"
+  }
+}
